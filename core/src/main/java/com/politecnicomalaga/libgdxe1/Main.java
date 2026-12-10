@@ -58,7 +58,7 @@ public class Main extends ApplicationAdapter {
     @Override
     public void render() {
 
-        /*  AAR
+        /*  AAR 
             Método corazón de todos los videojuegos Libgdx
             Aquí solemos tener:
              - control de entrada
@@ -68,6 +68,8 @@ public class Main extends ApplicationAdapter {
 
             Sabemos que se va a ejecutar una y otra vez, una y otra vez, hasta que alguién cierre la app
          */
+	/*mejorar la validación de datos de entrada y añadir comentarios Javadoc
+	*/
 
         //------------------------------
         //Control de entrada
